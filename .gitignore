@@ -424,3 +424,9 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# Pre-built Windows release (attach to a GitHub Release instead)
+# (the exe and dll are ignored, but the game's assets/ folder is kept)
+multiplayer minesweeper/multiplayer minesweepr/*
+!multiplayer minesweeper/multiplayer minesweepr/assets/
+minesweeper server/theserver/
